@@ -1,0 +1,10 @@
+build/
+impute-gpu
+data/
+*.igref
+*.igtgt
+*.igdos
+*.vcf.gz
+*.vcf
+*.o
+__pycache__/
