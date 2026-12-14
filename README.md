@@ -1,3 +1,10 @@
+> [!WARNING]
+> **Experimental GPU Acceleration Demo — Not a Source of Truth**
+>
+> This repository is a **research prototype and proof-of-concept demonstrating GPU/CUDA speedup potential**. It has **not** been formally validated for clinical, diagnostic, operational, or production scientific use — please **do not** use it as a sole source of truth or for medical, clinical, or mission-critical decisions.
+>
+> I'd love to explore **independent validation, edge-case testing, and comparisons against reference CPU pipelines** — if you're a domain expert or researcher interested in verifying or extending these results, please open an issue or PR!
+
 # impute-gpu
 
 **Zero-dependency CUDA C++17 haplotype phasing and genotype imputation engine** implementing Durbin's bidirectional PBWT, FP32 haploid Li–Stephens Forward–Backward (`Minimac4`/`Beagle5` mode), and exact $O(K^2)$ symmetric diploid Li–Stephens Forward–Backward (`GLIMPSE2` mode for unphased arrays and 1× low-coverage WGS / ancient DNA).
